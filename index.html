@@ -10,61 +10,99 @@
 
   <header class="hero">
     <nav>
-      <h1>SUNABACO CAFE</h1>
+      <div>
+        <h1>SUNABACO CAFE <span class="logo-mark">☕</span></h1>
+        <p>創業1978年・自家焙煎珈琲</p>
+      </div>
       <ul>
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#access">Access</a></li>
+        <li><a href="#menu">Menu<br><span>メニュー</span></a></li>
+        <li><a href="#about">About<br><span>当店について</span></a></li>
+        <li><a href="#access">Access<br><span>アクセス</span></a></li>
       </ul>
     </nav>
 
+    <div class="hero-slider">
+      <div class="slide slide1"></div>
+      <div class="slide slide2"></div>
+      <div class="slide slide3"></div>
+    </div>
+
     <div class="hero-text">
-      <h2>学びとコーヒーが出会う場所</h2>
-      <p>プログラミングの合間に、ほっと一息。</p>
-      <a href="#menu" class="btn">メニューを見る</a>
+      <p class="tagline">創業1978年・自家焙煎珈琲</p>
+      <h2>時を重ねた香りと、<br>学びのひととき。</h2>
+      <p>昔ながらの喫茶店のぬくもりと、新しい出会いが生まれる場所。</p>
+      <a href="#menu" class="btn">お品書きを見る</a>
     </div>
   </header>
 
   <main>
     <section id="menu" class="section">
       <h2>Menu</h2>
-      <div class="card">
-  <h3>アイスコーヒー</h3>
-  <p>夏限定メニュー</p>
-  <span>¥500</span>
-</div>
+      <p class="section-lead">店主が一杯ずつ丁寧に淹れる、昔ながらの味。</p>
+
       <div class="cards">
         <div class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="ブレンドコーヒー">
           <h3>ブレンドコーヒー</h3>
-          <p>香り豊かな定番コーヒー。</p>
+          <p>深煎り豆をじっくり抽出した、香り高い定番の一杯。</p>
           <span>¥450</span>
         </div>
+
         <div class="card">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735" alt="カフェラテ">
           <h3>カフェラテ</h3>
-          <p>やさしいミルクの味わい。</p>
+          <p>まろやかなミルクと香ばしいエスプレッソ。</p>
           <span>¥550</span>
         </div>
+
         <div class="card">
-          <h3>チーズケーキ</h3>
-          <p>コーヒーに合う濃厚スイーツ。</p>
+          <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad" alt="チーズケーキ">
+          <h3>自家製チーズケーキ</h3>
+          <p>しっとり濃厚。珈琲によく合う昔ながらの甘味。</p>
           <span>¥600</span>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c" alt="アイスコーヒー">
+          <h3>アイスコーヒー</h3>
+          <p>夏限定。すっきりとした苦味の冷たい一杯。</p>
+          <span>¥500</span>
         </div>
       </div>
     </section>
 
     <section id="about" class="section about">
-      <h2>About</h2>
-      <p>
-        SUNABACO CAFEは、学ぶ人・働く人・挑戦する人が集まるカフェです。
-        コーヒーを飲みながら、新しいアイデアや出会いが生まれる場所を目指しています。
-      </p>
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24" alt="店内の様子">
+      </div>
+      <div class="about-text">
+        <h2>About</h2>
+        <p>
+          SUNABACO CAFEは、学ぶ人・働く人・挑戦する人が集まる喫茶店です。
+          年季の入った木のカウンター、香ばしい珈琲の香り、静かに流れる時間。
+          ここでは、コーヒーを片手に新しいアイデアや出会いが生まれます。
+        </p>
+        <p>
+          1978年の創業以来、自家焙煎にこだわり、
+          一杯ずつ心を込めてお届けしています。
+        </p>
+      </div>
     </section>
 
-    <section id="access" class="section">
+    <section id="access" class="section access">
       <h2>Access</h2>
-      <p>住所：沖縄県〇〇市〇〇 1-2-3</p>
-      <p>営業時間：10:00〜18:00</p>
-      <p>定休日：日曜日</p>
+      <div class="access-wrap">
+        <div class="access-info">
+          <p>📍 住所：沖縄県〇〇市〇〇 1-2-3</p>
+          <p>🕰 営業時間：10:00〜18:00</p>
+          <p>📅 定休日：日曜日</p>
+        </div>
+
+        <iframe
+          src="https://maps.google.com/maps?q=okinawa&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          loading="lazy">
+        </iframe>
+      </div>
     </section>
   </main>
 
